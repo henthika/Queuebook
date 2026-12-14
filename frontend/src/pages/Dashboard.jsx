@@ -50,16 +50,8 @@ export default function Dashboard() {
             );
           }}
         </Loaded>
-        <form className="card form narrow" onSubmit={save}>
-          <h2>Your profile</h2>
-          <Alert kind={message.kind}>{message.text}</Alert>
-          <label>Name<input required {...field('name')} /></label>
-          <label>Phone<input {...field('phone')} /></label>
-          <label>Current password (only to change it)<input type="password" autoComplete="current-password" {...field('currentPassword')} /></label>
-          <label>New password<input type="password" minLength="8" autoComplete="new-password" {...field('password')} /></label>
-          <button className="btn">Save</button>
-        </form>
       </div>
     </>
   );
 }
+
